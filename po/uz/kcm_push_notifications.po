@@ -1,0 +1,221 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_push_notifications\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-02-09 00:42+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: selftest.cpp:34
+#, kde-format
+msgid "The operation timed out."
+msgstr "Amal vaqti tugadi."
+
+#: selftest.cpp:59
+#, kde-format
+msgid "Push notification self-test."
+msgstr "Push-bildirişnomani öz-özini sinaş."
+
+#: selftest.cpp:73
+#, kde-format
+msgid "Could not obtain push notification endpoint."
+msgstr "Push-bildirişnoma oxirgi nuqtasini olib bölmadi."
+
+#: selftest.cpp:126
+#, kde-format
+msgid "Received notification does not have the expected content."
+msgstr "Qabul qilingan bildirişnoma kutilgan tarkibga ega emas."
+
+#: ui/main.qml:28
+#, kde-format
+msgid "There is no push notification service running!"
+msgstr "Heç qanday push-bildirişnoma xizmati işlamayapti!"
+
+#: ui/main.qml:37
+#, kde-format
+msgid ""
+"There is a 3rd party push notification service running. Push notifications "
+"are available, but cannot be configured here."
+msgstr ""
+"Uçinçi tomon push-bildirişnoma xizmati işlamoqda. Push-bildirişnomalar "
+"mavjud, biroq ularni şu yerda sozlab bölmaydi."
+
+#: ui/main.qml:46
+#, kde-format
+msgid ""
+"<b>Online</b><br>Connected to the push notification server and operational."
+msgstr ""
+"<b>Onlayn</b><br>Push-bildirişnomalar serveriga ulangan va işçi holatda."
+
+#: ui/main.qml:55
+#, kde-format
+msgid "<b>Idle</b><br>There are no applications using push notifications."
+msgstr ""
+"<b>Kutiş holatida</b><br>Push-bildirişnomalardan foydalanayotgan ilovalar "
+"yöq."
+
+#: ui/main.qml:65
+#, kde-format
+msgid ""
+"<b>Offline</b><br>Network connection to the server could not be established "
+"(%1)."
+msgstr "<b>Oflayn</b><br>Serverga tarmoq ulanişini örnatib bölmadi (%1)."
+
+#: ui/main.qml:66
+#, kde-format
+msgid ""
+"<b>Offline</b><br>Network connection to the server could not be established."
+msgstr "<b>Oflayn</b><br>Serverga tarmoq ulanişini örnatib bölmadi."
+
+#: ui/main.qml:76
+#, kde-format
+msgid "<b>Offline</b><br>Could not authenticate at the server (%1)."
+msgstr "<b>Oflayn</b><br>Serverda autentifikatsiyadan ötib bölmadi (%1)."
+
+#: ui/main.qml:77
+#, kde-format
+msgid "<b>Offline</b><br>Could not authenticate at the server."
+msgstr "<b>Oflayn</b><br>Serverda autentifikatsiyadan ötib bölmadi."
+
+#: ui/main.qml:86
+#, kde-format
+msgid "<b>Offline</b><br>Push notifications are not set up yet."
+msgstr "<b>Oflayn</b><br>Push-bildirişnomalar hali sozlanmagan."
+
+#: ui/main.qml:114
+#, kde-format
+msgid "Push provider:"
+msgstr "Push-provayder:"
+
+#: ui/main.qml:154 ui/main.qml:181 ui/main.qml:233 ui/main.qml:285
+#, kde-format
+msgid "URL:"
+msgstr "URL:"
+
+#: ui/main.qml:159
+#, kde-format
+msgid "Client token:"
+msgstr "Mijoz tokeni:"
+
+#: ui/main.qml:186
+#, kde-format
+msgid "User name:"
+msgstr "Foydalanuvçi nomi:"
+
+#: ui/main.qml:192
+#, kde-format
+msgid "Authenticate"
+msgstr "Autentifikatsiyadan ötiş"
+
+#: ui/main.qml:240
+#, kde-format
+msgid ""
+"Note that ntfy.sh is rate-limiting applications. It will therefore not work "
+"with applications with a larger amount of users, such as public Matrix or "
+"Mastodon instances."
+msgstr ""
+"Şuni yodda tutingki, ntfy.sh ilovalarga sörovlar çegarasini qöllaydi. Şu "
+"sababli u ommaviy Matrix yoki Mastodon nusxalari kabi köp foydalanuvçili "
+"ilovalar bilan işlamaydi."
+
+#: ui/main.qml:245
+#, kde-format
+msgid "Authentication method:"
+msgstr "Autentifikatsiya usuli:"
+
+#: ui/main.qml:246
+#, kde-format
+msgctxt "authentication method"
+msgid "None"
+msgstr "Yöq"
+
+#: ui/main.qml:246
+#, kde-format
+msgctxt "authentication method"
+msgid "Password"
+msgstr "Parol"
+
+#: ui/main.qml:246
+#, kde-format
+msgctxt "authentication method"
+msgid "Token"
+msgstr "Token"
+
+#: ui/main.qml:260
+#, kde-format
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#: ui/main.qml:266
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#: ui/main.qml:266
+#, kde-format
+msgctxt "authentication token"
+msgid "Token:"
+msgstr "Token:"
+
+#: ui/main.qml:331
+#, kde-format
+msgid "Push notifications are working correctly."
+msgstr "Push-bildirişnomalar töğri işlamoqda."
+
+#: ui/main.qml:333
+#, kde-format
+msgid "Push notification test failed."
+msgstr "Push-bildirişnoma sinovi amalga oşmadi."
+
+#: ui/main.qml:335
+#, kde-format
+msgid "Registering with push server…"
+msgstr "Push-serverda röyxatdan ötilmoqda…"
+
+#: ui/main.qml:337
+#, kde-format
+msgid "Sending push notification…"
+msgstr "Push-bildirişnoma yuborilmoqda…"
+
+#: ui/main.qml:339
+#, kde-format
+msgid "Waiting to receive push notification…"
+msgstr "Push-bildirişnomani qabul qiliş kutilmoqda…"
+
+#: ui/main.qml:346
+#, kde-format
+msgctxt "@action:button"
+msgid "Test"
+msgstr "Sinov"
+
+#: ui/main.qml:363
+#, kde-format
+msgid "Applications"
+msgstr "Ilovalar"
+
+#: ui/main.qml:393
+#, kde-format
+msgid "Unregister application from push notifications"
+msgstr "Ilovani push-bildirişnomalardan röyxatdan çiqariş"
+
+#: ui/main.qml:400
+#, kde-format
+msgctxt "@title:window"
+msgid "Unregister Application"
+msgstr "Ilovani röyxatdan çiqariş"
+
+#: ui/main.qml:401
+#, kde-format
+msgctxt "%1 is an application name"
+msgid "Are you sure you want to unregister '%1'?"
+msgstr "Haqiqatan ham '%1' ni röyxatdan çiqarmoqçimisiz?"
