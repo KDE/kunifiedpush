@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kunifiedpush package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kunifiedpush\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-02-09 00:42+0000\n"
-"PO-Revision-Date: 2025-08-25 12:25+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #: selftest.cpp:34
 #, kde-format
@@ -41,7 +42,7 @@ msgstr "Saņemtajam paziņojumam nav gaidītais saturs."
 #: ui/main.qml:28
 #, kde-format
 msgid "There is no push notification service running!"
-msgstr "Nav palaists neviens pašpiegādes paziņojumu serviss!"
+msgstr "Nav palaists neviens pašpiegādes paziņojumu pakalpojums!"
 
 #: ui/main.qml:37
 #, kde-format
@@ -49,8 +50,8 @@ msgid ""
 "There is a 3rd party push notification service running. Push notifications "
 "are available, but cannot be configured here."
 msgstr ""
-"Ir palaists 3. puses pašpiegādes paziņojuma serviss. Pašpiegādes paziņojumi "
-"ir pieejami, bet tos te nevar konfigurēt."
+"Ir palaists trešās puses pašpiegādes paziņojumu pakalpojums. Pašpiegādes "
+"paziņojumi ir pieejami, bet tos šeit nevar konfigurēt."
 
 #: ui/main.qml:46
 #, kde-format
@@ -62,36 +63,35 @@ msgstr ""
 #: ui/main.qml:55
 #, kde-format
 msgid "<b>Idle</b><br>There are no applications using push notifications."
-msgstr ""
-"<b>Dīkstāvē</b><br>Neviena programma neizmanto pašpiegādes paziņojumus."
+msgstr "<b>Dīkstāvē</b><br>Neviena lietotne neizmanto pašpiegādes paziņojumus."
 
 #: ui/main.qml:65
 #, kde-format
 msgid ""
 "<b>Offline</b><br>Network connection to the server could not be established "
 "(%1)."
-msgstr "<b>Nesaistē</b><br>Neizdodas izveidot savienojumu ar serveri (%1)."
+msgstr "<b>Bezsaistē</b><br>Neizdodas izveidot savienojumu ar serveri (%1)."
 
 #: ui/main.qml:66
 #, kde-format
 msgid ""
 "<b>Offline</b><br>Network connection to the server could not be established."
-msgstr "<b>Nesaistē</b><br>Neizdodas izveidot savienojumu ar serveri."
+msgstr "<b>Bezsaistē</b><br>Neizdodas izveidot savienojumu ar serveri."
 
 #: ui/main.qml:76
 #, kde-format
 msgid "<b>Offline</b><br>Could not authenticate at the server (%1)."
-msgstr "<b>Nesaistē</b><br>Neizdevās autentificēties servera pusē (%1)."
+msgstr "<b>Bezsaistē</b><br>Neizdevās autentificēties servera pusē (%1)."
 
 #: ui/main.qml:77
 #, kde-format
 msgid "<b>Offline</b><br>Could not authenticate at the server."
-msgstr "<b>Nesaistē</b><br>Neizdevās autentificēties servera pusē."
+msgstr "<b>Bezsaistē</b><br>Neizdevās autentificēties servera pusē."
 
 #: ui/main.qml:86
 #, kde-format
 msgid "<b>Offline</b><br>Push notifications are not set up yet."
-msgstr "<b>Nesaistē</b><br>Pašpiegādes paziņojumi vēl nav sagatavoti darbam."
+msgstr "<b>Bezsaistē</b><br>Pašpiegādes paziņojumi vēl nav sagatavoti darbam."
 
 #: ui/main.qml:114
 #, kde-format
@@ -125,60 +125,58 @@ msgid ""
 "with applications with a larger amount of users, such as public Matrix or "
 "Mastodon instances."
 msgstr ""
-"Ievērojiet, ka „ntfy.sh“ ir lieluma ierobežota programma. Tā nedarbosies ar "
-"programmām, kas satur lielu lietotāju skaitu, piemēram, „Matrix“ vai "
-"„Mastodon“ instances."
+"Ievērojiet, ka „ntfy.sh“ ierobežo lietotņu pieprasījumu biežumu. Tāpēc tas "
+"nedarbosies ar lietotnēm, kurām ir daudz lietotāju, piemēram, publiskām "
+"„Matrix“ vai „Mastodon“ instancēm."
 
 #: ui/main.qml:245
-#, fuzzy, kde-format
-#| msgid "Authenticate"
+#, kde-format
 msgid "Authentication method:"
-msgstr "Autentificēties"
+msgstr "Autentifikācijas metode:"
 
 #: ui/main.qml:246
 #, kde-format
 msgctxt "authentication method"
 msgid "None"
-msgstr ""
+msgstr "Nav"
 
 #: ui/main.qml:246
 #, kde-format
 msgctxt "authentication method"
 msgid "Password"
-msgstr ""
+msgstr "Parole"
 
 #: ui/main.qml:246
 #, kde-format
 msgctxt "authentication method"
 msgid "Token"
-msgstr ""
+msgstr "Marķieris"
 
 #: ui/main.qml:260
-#, fuzzy, kde-format
-#| msgid "User name:"
+#, kde-format
 msgid "Username:"
 msgstr "Lietotājvārds:"
 
 #: ui/main.qml:266
 #, kde-format
 msgid "Password:"
-msgstr ""
+msgstr "Parole:"
 
 #: ui/main.qml:266
 #, kde-format
 msgctxt "authentication token"
 msgid "Token:"
-msgstr ""
+msgstr "Marķieris:"
 
 #: ui/main.qml:331
 #, kde-format
 msgid "Push notifications are working correctly."
-msgstr "Pašpiegādes paziņojumi darbojas pareizi"
+msgstr "Pašpiegādes paziņojumi darbojas pareizi."
 
 #: ui/main.qml:333
 #, kde-format
 msgid "Push notification test failed."
-msgstr "Pašpiegādes paziņojums tests neizdevās."
+msgstr "Pašpiegādes paziņojuma tests neizdevās."
 
 #: ui/main.qml:335
 #, kde-format
@@ -204,24 +202,24 @@ msgstr "Pārbaudīt"
 #: ui/main.qml:363
 #, kde-format
 msgid "Applications"
-msgstr "Programmas"
+msgstr "Lietotnes"
 
 #: ui/main.qml:393
 #, kde-format
 msgid "Unregister application from push notifications"
-msgstr "Atcelt programmas reģistrāciju pašpiegādes paziņojumiem"
+msgstr "Atcelt lietotnes reģistrāciju pašpiegādes paziņojumiem"
 
 #: ui/main.qml:400
 #, kde-format
 msgctxt "@title:window"
 msgid "Unregister Application"
-msgstr "Noņemt programmas reģistrāciju"
+msgstr "Noņemt lietotnes reģistrāciju"
 
 #: ui/main.qml:401
 #, kde-format
 msgctxt "%1 is an application name"
 msgid "Are you sure you want to unregister '%1'?"
-msgstr "Vai tiešām vēlaties noņemt programmas „%1“ reģistrāciju?"
+msgstr "Vai tiešām vēlaties noņemt lietotnes „%1“ reģistrāciju?"
 
 #~ msgid "Url:"
 #~ msgstr "URL:"
