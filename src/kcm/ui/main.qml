@@ -260,10 +260,10 @@ KCM.ScrollViewKCM {
                         Kirigami.FormData.label: i18n("Username:")
                         visible: authMethod.currentIndex === 1
                     }
-                    QQC2.TextField {
+                    Kirigami.PasswordField {
                         id: secret
                         text: root.pushProviderConfig['Secret'] ?? ''
-                        Kirigami.FormData.label: authMethod.currentIndx === 1 ? i18n("Password:") : i18nc("authentication token", "Token:")
+                        Kirigami.FormData.label: authMethod.currentIndex === 1 ? i18n("Password:") : i18nc("authentication token", "Token:")
                         visible: authMethod.currentIndex > 0
                     }
                 }
